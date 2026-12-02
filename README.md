@@ -1,4 +1,6 @@
-### Hi there 👋
--  I’m stduying at Bilkent University as a junior
--  I'm working as a Java Developer
--  How to reach me: email ardayuksel470@gmail.com
+### Hi, I'm Arda 👋
+
+- 🎓 Senior Computer Science student at Bilkent University.
+- 💻 Working as a Java developer, with experience in C++ and Python.
+- 📚 Interested in probability, stochastic processes, machine learning, and statistical modeling.
+- 📫 Contact: ardayuksel470@gmail.com
